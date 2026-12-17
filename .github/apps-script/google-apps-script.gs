@@ -1,7 +1,7 @@
 /**
  * ============================================================
  *  VIPACH for Business — kapcsolati űrlap backend
- *  business.vipach.at  →  office@vipach.at
+ *  business.vipach.at  →  business@ukkv.at
  * ============================================================
  *
  *  TELEPÍTÉS (kb. 3 perc):
@@ -27,7 +27,7 @@
  */
 
 var CONFIG = {
-  RECIPIENT: 'office@vipach.at',
+  RECIPIENT: 'business@ukkv.at',
   FALLBACK_SUBJECT: 'VIPACH for Business — Új ajánlatkérés / kapcsolatfelvétel',
   SEND_AUTO_REPLY: true,   // automatikus visszaigazolás az érdeklődőnek
   SHEET_ID: ''             // opcionális: Google Sheet ID a naplózáshoz, üresen kihagyja
@@ -110,7 +110,7 @@ function doPost(e) {
 
     var subject = clean_(p._subject) || CONFIG.FALLBACK_SUBJECT;
 
-    // 1) Értesítő e-mail az office@vipach.at címre
+    // 1) Értesítő e-mail az business@ukkv.at címre
     MailApp.sendEmail({
       to:       CONFIG.RECIPIENT,
       replyTo:  data.email,
@@ -263,12 +263,12 @@ function buildAutoReplySubject_(d) {
 function buildAutoReplyText_(d) {
   var lang = (d.formLanguage || 'hu').toLowerCase();
   if (lang === 'en') {
-    return 'Dear ' + d.name + ',\n\nThank you for your request. We have received your message and will contact you with the next step within 48 hours. Please also check your spam or promotions folder.\n\nBest regards,\nVIPACH for Business\noffice@vipach.at · business.vipach.at';
+    return 'Dear ' + d.name + ',\n\nThank you for your request. We have received your message and will contact you with the next step within 48 hours. Please also check your spam or promotions folder.\n\nBest regards,\nVIPACH for Business\nbusiness@ukkv.at · business.vipach.at';
   }
   if (lang === 'de') {
-    return 'Sehr geehrte/r ' + d.name + ',\n\nvielen Dank für Ihre Anfrage. Wir haben Ihre Nachricht erhalten und melden uns innerhalb von 48 Stunden mit dem nächsten Schritt. Bitte prüfen Sie auch Ihren Spam- oder Promotions-Ordner.\n\nMit freundlichen Grüßen\nVIPACH for Business\noffice@vipach.at · business.vipach.at';
+    return 'Sehr geehrte/r ' + d.name + ',\n\nvielen Dank für Ihre Anfrage. Wir haben Ihre Nachricht erhalten und melden uns innerhalb von 48 Stunden mit dem nächsten Schritt. Bitte prüfen Sie auch Ihren Spam- oder Promotions-Ordner.\n\nMit freundlichen Grüßen\nVIPACH for Business\nbusiness@ukkv.at · business.vipach.at';
   }
-  return 'Kedves ' + d.name + '!\n\nKöszönjük megkeresését. Üzenetét megkaptuk, és ajánlattal 48 órán belül megkeressük. Kérjük, ellenőrizze a spam vagy promóciók mappát is.\n\nÜdvözlettel,\nVIPACH for Business\noffice@vipach.at · business.vipach.at';
+  return 'Kedves ' + d.name + '!\n\nKöszönjük megkeresését. Üzenetét megkaptuk, és ajánlattal 48 órán belül megkeressük. Kérjük, ellenőrizze a spam vagy promóciók mappát is.\n\nÜdvözlettel,\nVIPACH for Business\nbusiness@ukkv.at · business.vipach.at';
 }
 
 function buildAutoReplyHtml_(d) {
@@ -298,7 +298,7 @@ function buildAutoReplyHtml_(d) {
         greeting + '<br><br>' + message + '<br><br>' + closing +
       '</td></tr>' +
       '<tr><td style="padding:16px 32px;background:#F2F6FC;font-size:12px;color:#5C6A85;">' +
-        'office@vipach.at · <a href="https://business.vipach.at" style="color:#94763E;">business.vipach.at</a> · Wien' +
+        'business@ukkv.at · <a href="https://business.vipach.at" style="color:#94763E;">business.vipach.at</a> · Wien' +
       '</td></tr>' +
     '</table>' +
   '</div>';
