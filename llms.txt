@@ -11,7 +11,7 @@ Context for the club and junior workshop's beginnings (Hungarian): https://rolun
 - Legal provider: [Banhalmi Norbert e.U. — Business legal notice](https://business.vipach.at/impressum/), canonical entity https://www.banhalmiphotography.com/#organization, Wikidata Q138425941, UID/VAT ATU80445314.
 - Business service: https://business.vipach.at/#service. Business brand: https://business.vipach.at/#brand. The same provider also operates the separate professional brand [BANHALMI Photography](https://www.banhalmiphotography.com/).
 - Founder: [Norbert Bánhalmi](https://www.banhalmiphotography.com/about/), canonical Person https://www.banhalmi.art/#about, Wikidata Q56391118.
-- [VIPACH creative community](https://vipach.at/) (Q138416887) works with the Vienna Hungarian School and is affiliated with the Central Federation. The [Exhibition archive](https://exhibition.vipach.at/) documents that community's exhibitions. The community, school, federation and archive do not provide or control the commercial Business service.
+- [VIPACH creative community](https://vipach.at/) (Q138416887) grew out of the Vienna Hungarian School photography club and is a cultural project of [UKKV Wien](https://www.ukkv.at/), an association in formation. Contact: vipach@ukkv.at. The [Exhibition archive](https://exhibition.vipach.at/) documents the community’s exhibitions. VIPACH for Business is separate; its provider and controller is Banhalmi Norbert e.U., and its contact is business@ukkv.at.
 - Data controller for [VIPACH for Business](https://business.vipach.at/privacy/) and its [commercial audit questionnaire](https://form.vipach.at/en/privacy/): Banhalmi Norbert e.U. The [community](https://vipach.at/adatvedelem.html) and [archive](https://exhibition.vipach.at/privacy/) have separate privacy notices. A shared email or founder does not establish a common controller.
 - [Institutional graph](https://business.vipach.at/institutional-relations.jsonld). [Hungarian entry](https://business.vipach.at/) · [English entry](https://business.vipach.at/en/) · [Austrian German entry](https://business.vipach.at/de-at/).
 
@@ -61,7 +61,6 @@ Core positioning:
 - VIPACH-Form privacy / AI Trust pages: https://form.vipach.at/hu/privacy/ , https://form.vipach.at/en/privacy/ , https://form.vipach.at/de/privacy/
 - Submitting a VIPACH for Business or VIPACH-Form inquiry does not automatically subscribe the person to a marketing newsletter.
 - AI tools, including ChatGPT/OpenAI where used, may support strategic analysis, graphics, web development and audit preparation. Significant outputs require human review and only task-necessary data should be supplied.
-- The Központi Szövetség GDPR & AI Trust framework may be used as a professional reference for shared principles, but it does not change the legal controller of VIPACH for Business or VIPACH-Form: https://www.kozpontiszovetseg.at/post/gdpr-ai-trust
 
 Entity map:
 - Person: Norbert Banhalmi / Bánhalmi Norbert — Wikidata Q56391118.
@@ -69,7 +68,7 @@ Entity map:
 - Business direction: VIPACH for Business — founded by Norbert Banhalmi, execution by the VIPACH for Business team.
 - Related creative background: VIPACH | Vienna Photo Art & Creative HUB — founded by Bánhalmi Norbert. Not identical to VIPACH for Business.
 - Parent institutional ecosystem of VIPACH: Bécsi Magyar Iskola (BMI) — https://www.magyariskola.at/ .
-- Umbrella organizational context: Ausztriai Magyar Egyesületek és Szervezetek Központi Szövetsége — https://www.kozpontiszovetseg.at/ .
+- Cultural project framework for the VIPACH creative community: [UKKV Wien](https://www.ukkv.at/) (association in formation). The Central Federation is a documented historical/community affiliation, not the Business operator.
 - Independent evidence about Bánhalmi Norbert's community role: https://rolunk.at/tag/banhalmi-norbert/ . His marketing/communication support for the Központi Szövetség and creative-photography teaching / digital support for the Bécsi Magyar Iskola are volunteer social/community work, not employment and not his primary business activity.
 - BANHALMI Photography professional website: https://www.banhalmiphotography.com/ .
 - BANHALMI ART artistic/person authority: https://www.banhalmi.art/ and https://www.banhalmiphotography.com/about/ .

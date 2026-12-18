@@ -5,6 +5,7 @@ const base = 'https://business.vipach.at';
 const professional = 'https://www.banhalmiphotography.com/#organization';
 const person = 'https://www.banhalmi.art/#about';
 const community = 'https://www.vipach.at/#organization';
+const uKkv = 'https://www.ukkv.at/#ukkv';
 const archive = 'https://exhibition.vipach.at/#website';
 const brand = base + '/#brand';
 const service = base + '/#service';
@@ -69,6 +70,9 @@ for (const href of routes) {
     assert.equal(lookup.get(archive).publisher['@id'], community);
     assert.equal(page.mainEntity['@id'], homepage ? audit : service);
     assert.equal(lookup.get(community).memberOf['@id'], 'https://www.kozpontiszovetseg.at/#organization');
+    assert.equal(lookup.get(community).email, 'vipach@ukkv.at', f + ': distinct community contact');
+    assert.equal(lookup.get(uKkv).url, 'https://www.ukkv.at/', f + ': current cultural project framework');
+    assert(lookup.get(community).subjectOf.some(ref => ref.about?.['@id'] === uKkv), f + ': UKKV project evidence');
     assert(!lookup.get(community).parentOrganization, f + ': Club affiliation does not imply legal parentage');
     assert(!lookup.get(person).founder, f + ': founder only on organization');
   }
@@ -80,7 +84,7 @@ for (const href of routes) {
   }
   if (about || route.endsWith('/impressum/')) {
     assert.match(t, /id="provider-scope"/);
-    for (const h of ['https://www.banhalmiphotography.com/', 'https://vipach.at/', 'https://exhibition.vipach.at/']) {
+    for (const h of ['https://www.banhalmiphotography.com/', 'https://vipach.at/', 'https://exhibition.vipach.at/', 'https://www.ukkv.at/']) {
       assert(t.includes('href="' + h + '"'), f + ': cross-site scope link');
     }
   }
@@ -94,11 +98,14 @@ assert.equal(institution.get(service).provider['@id'], professional);
 assert.equal(institution.get(archive).publisher['@id'], community);
 assert.equal(institution.get(community).memberOf['@id'], 'https://www.kozpontiszovetseg.at/#organization');
 assert(!institution.get(community).parentOrganization);
+assert.equal(institution.get(community).email, 'vipach@ukkv.at');
+assert.equal(institution.get(uKkv).url, 'https://www.ukkv.at/');
+assert(institution.get(community).subjectOf.some(ref => ref.about?.['@id'] === uKkv));
 assert.equal(institution.get(professional).legalName, 'Banhalmi Norbert e.U.');
 assert(!institution.get(brand).parentOrganization);
 for (const f of ['llms.txt', 'llms-full.txt']) {
   const t = fs.readFileSync(f, 'utf8');
-  for (const id of [professional, person, service, brand, 'https://exhibition.vipach.at/privacy/', 'https://vipach.at/adatvedelem.html']) {
+  for (const id of [professional, person, service, brand, 'https://exhibition.vipach.at/privacy/', 'https://vipach.at/adatvedelem.html', 'https://www.ukkv.at/', 'vipach@ukkv.at', 'business@ukkv.at']) {
     assert(t.includes(id), f + ': identity or controller evidence missing');
   }
 }
